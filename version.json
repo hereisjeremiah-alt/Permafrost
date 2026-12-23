@@ -1,8 +1,8 @@
 {
-  "build": 3,
-  "version": "0.3.0",
+  "build": 4,
+  "version": "0.4.0",
   "file": "Permafrost.zip",
-  "size": 95608639,
-  "sha256": "719aa5c7456aebfd2930440d19ab2f31f0268a29c241eedc637d11d16de2e831",
-  "notes": "Falkenrode, the first survival map: wake up in the ash, find your notebook, explore the burnt village. The testing area is now in the main menu. New recorded gun, reload and footstep sounds, gun echoes that trail off after the last shot, much quieter robots, near-silent Stalkers and a new shotgun reload."
+  "size": 99773496,
+  "sha256": "e30a441c4793b01d85a48a1daf57f1364d4a2626b07e5424ca0eae424e1ed8dd",
+  "notes": "Bigger map with hills, a stream, a farm, a petrol station, a second village and a crash site. Robots now hunt you, and you can fight them and scavenge the wrecks. Inventory, food, water, health and stamina. Weapons and notebooks to find. New car models. Gun sounds rebuilt with more punch and no metallic ring. You can hear Stalkers again if you listen."
 }
