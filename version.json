@@ -1,13 +1,14 @@
 {
-  "build": 7,
-  "version": "0.7.0",
+  "build": 8,
+  "version": "0.8.0",
   "file": "Permafrost.zip",
-  "size": 136419645,
-  "sha256": "1b90c12d8eaf904c679be422b81ac57cfe1a557b97d9f2346d38ae9a21e37e43",
-  "notes": "Realistic player model you can switch on in Settings, new explosions, a hideout you can clean up, repair and build on, craftable ammo, rebuilt fences, better crates and shelves, and a much lighter load on the graphics card.",
+  "size": 156446466,
+  "sha256": "db8ead30a347bb596daafbf84afcb1fac5ae863618232a362bd692506809bd3b",
+  "notes": "Doors open. New drag and drop inventory, backpacks, clearer crafting. Hunting and cooking. Building fixed. Shutters, signs, music, audio settings. No more floating debris.",
   "parts": [
     "Permafrost.zip.001",
     "Permafrost.zip.002",
-    "Permafrost.zip.003"
+    "Permafrost.zip.003",
+    "Permafrost.zip.004"
   ]
 }
