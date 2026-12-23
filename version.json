@@ -1,8 +1,13 @@
 {
-  "build": 4,
-  "version": "0.4.0",
+  "build": 5,
+  "version": "0.5.0",
   "file": "Permafrost.zip",
-  "size": 99773496,
-  "sha256": "e30a441c4793b01d85a48a1daf57f1364d4a2626b07e5424ca0eae424e1ed8dd",
-  "notes": "Bigger map with hills, a stream, a farm, a petrol station, a second village and a crash site. Robots now hunt you, and you can fight them and scavenge the wrecks. Inventory, food, water, health and stamina. Weapons and notebooks to find. New car models. Gun sounds rebuilt with more punch and no metallic ring. You can hear Stalkers again if you listen."
+  "size": 104095389,
+  "sha256": "457c1c6c8bc270a2f3484b32484627245516d205daced4cc2badc1bf133bf5d5",
+  "notes": "A much bigger map with five towns, car wrecks, cliffs, a gorge, a lake and a quarry. A safe, detailed starting area with a pistol in the house. Real gun recordings in stereo. Punching, smoother hands, a proper ragdoll death. Robots now spread out, flank and take turns. 3D fire. Press Enter twice to skip waking up.",
+  "parts": [
+    "Permafrost.zip.001",
+    "Permafrost.zip.002",
+    "Permafrost.zip.003"
+  ]
 }
