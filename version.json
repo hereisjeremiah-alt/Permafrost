@@ -1,10 +1,10 @@
 {
-  "build": 6,
-  "version": "0.6.0",
+  "build": 7,
+  "version": "0.7.0",
   "file": "Permafrost.zip",
-  "size": 111228506,
-  "sha256": "eaeb85153447aaf3c0d3a7dc66f03b41a067822117619b4ff66429c1c708d0f3",
-  "notes": "Robots walk, turn, sidestep and back up with real weight, lose limbs and fall apart. New ground, grass, trees, light, day and night, weather. A dog, a radio trail, crafting, a home base, a map and full graphics settings.",
+  "size": 136419645,
+  "sha256": "1b90c12d8eaf904c679be422b81ac57cfe1a557b97d9f2346d38ae9a21e37e43",
+  "notes": "Realistic player model you can switch on in Settings, new explosions, a hideout you can clean up, repair and build on, craftable ammo, rebuilt fences, better crates and shelves, and a much lighter load on the graphics card.",
   "parts": [
     "Permafrost.zip.001",
     "Permafrost.zip.002",
