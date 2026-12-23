@@ -1,10 +1,10 @@
 {
-  "build": 9,
-  "version": "0.9.0",
+  "build": 10,
+  "version": "0.10.0",
   "file": "Permafrost.zip",
-  "size": 166197937,
-  "sha256": "5285774ba1e94c09290c8178a44519b205feee7b7ae2f2ae7291f1b59c8ce455",
-  "notes": "Build 9: new bigger map, landmarks and tunnels, generators and cables you plug in yourself, captured machines, gun attachments, injuries, gardening, tree felling, climbing and sliding, new ambience, realism and difficulty",
+  "size": 166235604,
+  "sha256": "44bf14ac0cd06ff782f89a41183d3dd31060c82d96fd7d5a31f60492e4487124",
+  "notes": "Map check: fixed floating and badly placed things, smoother roads, steadier logs",
   "parts": [
     "Permafrost.zip.001",
     "Permafrost.zip.002",
