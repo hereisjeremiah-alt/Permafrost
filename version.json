@@ -1,10 +1,10 @@
 {
-  "build": 5,
-  "version": "0.5.0",
+  "build": 6,
+  "version": "0.6.0",
   "file": "Permafrost.zip",
-  "size": 104095389,
-  "sha256": "457c1c6c8bc270a2f3484b32484627245516d205daced4cc2badc1bf133bf5d5",
-  "notes": "A much bigger map with five towns, car wrecks, cliffs, a gorge, a lake and a quarry. A safe, detailed starting area with a pistol in the house. Real gun recordings in stereo. Punching, smoother hands, a proper ragdoll death. Robots now spread out, flank and take turns. 3D fire. Press Enter twice to skip waking up.",
+  "size": 111228506,
+  "sha256": "eaeb85153447aaf3c0d3a7dc66f03b41a067822117619b4ff66429c1c708d0f3",
+  "notes": "Robots walk, turn, sidestep and back up with real weight, lose limbs and fall apart. New ground, grass, trees, light, day and night, weather. A dog, a radio trail, crafting, a home base, a map and full graphics settings.",
   "parts": [
     "Permafrost.zip.001",
     "Permafrost.zip.002",
