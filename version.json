@@ -1,8 +1,8 @@
 {
-  "build": 1,
-  "version": "0.1.0",
+  "build": 2,
+  "version": "0.2.0",
   "file": "Permafrost.zip",
-  "size": 83238520,
-  "sha256": "e3a1309a1e7f98a0638da35aa8810daf4c81dc2e9356af14c94af8b07477c38e",
-  "notes": "First build. Walk around in first person and inspect all 14 robots in all four variants, with walk, aim and attack previews."
+  "size": 89710524,
+  "sha256": "6cf30481ebcb31b954c3c675a2f808468d354b35c611dad1b27001a32dca76dd",
+  "notes": "Weapons bench with a pocket knife, P8, G3, Mauser 98 hunting rifle and side-by-side shotgun. Arms-only first person, new walk and run, footsteps for every robot, fixed Stalker and Walker legs, and a Frames tab with a frame limit and counter."
 }
