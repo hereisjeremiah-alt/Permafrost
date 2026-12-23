@@ -1,8 +1,8 @@
 {
-  "build": 2,
-  "version": "0.2.0",
+  "build": 3,
+  "version": "0.3.0",
   "file": "Permafrost.zip",
-  "size": 89710524,
-  "sha256": "6cf30481ebcb31b954c3c675a2f808468d354b35c611dad1b27001a32dca76dd",
-  "notes": "Weapons bench with a pocket knife, P8, G3, Mauser 98 hunting rifle and side-by-side shotgun. Arms-only first person, new walk and run, footsteps for every robot, fixed Stalker and Walker legs, and a Frames tab with a frame limit and counter."
+  "size": 95608639,
+  "sha256": "719aa5c7456aebfd2930440d19ab2f31f0268a29c241eedc637d11d16de2e831",
+  "notes": "Falkenrode, the first survival map: wake up in the ash, find your notebook, explore the burnt village. The testing area is now in the main menu. New recorded gun, reload and footstep sounds, gun echoes that trail off after the last shot, much quieter robots, near-silent Stalkers and a new shotgun reload."
 }
