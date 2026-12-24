@@ -1,10 +1,10 @@
 {
-  "build": 10,
-  "version": "0.10.0",
+  "build": 11,
+  "version": "0.11.0",
   "file": "Permafrost.zip",
-  "size": 166235604,
-  "sha256": "44bf14ac0cd06ff782f89a41183d3dd31060c82d96fd7d5a31f60492e4487124",
-  "notes": "Map check: fixed floating and badly placed things, smoother roads, steadier logs",
+  "size": 172511281,
+  "sha256": "0cce25610cb1bdebb756a8ba83c6a0ad768e71d7f28492e7ddd74f598f62b16d",
+  "notes": "10 new guns, hallucinations, and a faster renderer",
   "parts": [
     "Permafrost.zip.001",
     "Permafrost.zip.002",
