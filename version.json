@@ -1,15 +1,16 @@
 {
-  "build": 12,
-  "version": "0.12.0",
+  "build": 13,
+  "version": "0.13.0",
   "file": "Permafrost.zip",
-  "size": 198931024,
-  "sha256": "0d7c660e5e649ec1abd847f6a1040fd21b694fdd30a40ca53a0a07350b49a898",
-  "notes": "New robots, trees, textures and screens. Build a base anywhere, heat and patrols, Titans, clear days with a horizon.",
+  "size": 286778138,
+  "sha256": "ed410f8db6f5c8e2225dc5642164e2c5a69668d3e526e29d7f11f0ba3c5a713a",
+  "notes": "Build 13",
   "parts": [
     "Permafrost.zip.001",
     "Permafrost.zip.002",
     "Permafrost.zip.003",
     "Permafrost.zip.004",
-    "Permafrost.zip.005"
+    "Permafrost.zip.005",
+    "Permafrost.zip.006"
   ]
 }
