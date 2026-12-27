@@ -1,10 +1,10 @@
 {
-  "build": 19,
-  "version": "0.19.0",
+  "build": 20,
+  "version": "0.20.0",
   "file": "Permafrost.zip",
-  "size": 491648243,
-  "sha256": "33fc1d3bc617431b1f3e0e9f42fc74fc6d04fd9e33be1c1e00b22687b48aa2c8",
-  "notes": "Build 19",
+  "size": 578968707,
+  "sha256": "e939cd910a07515251fe40740d63c6799db27c5d07c582e35d88e5da51517a4d",
+  "notes": "Build 20",
   "parts": [
     "Permafrost.zip.001",
     "Permafrost.zip.002",
@@ -16,6 +16,8 @@
     "Permafrost.zip.008",
     "Permafrost.zip.009",
     "Permafrost.zip.010",
-    "Permafrost.zip.011"
+    "Permafrost.zip.011",
+    "Permafrost.zip.012",
+    "Permafrost.zip.013"
   ]
 }
