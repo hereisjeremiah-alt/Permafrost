@@ -1,10 +1,10 @@
 {
-  "build": 20,
-  "version": "0.20.0",
+  "build": 21,
+  "version": "0.20.1",
   "file": "Permafrost.zip",
-  "size": 578968707,
-  "sha256": "e939cd910a07515251fe40740d63c6799db27c5d07c582e35d88e5da51517a4d",
-  "notes": "Build 20",
+  "size": 578983807,
+  "sha256": "56385d36b57813d94d62f961935d0c390ad419f6049ebf65231f427cbdd23be1",
+  "notes": "Robot paint: OZYRN is black, every class has its own colour, markings are back, smooth edges",
   "parts": [
     "Permafrost.zip.001",
     "Permafrost.zip.002",
