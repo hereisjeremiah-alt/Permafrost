@@ -1,10 +1,10 @@
 {
-  "build": 21,
-  "version": "0.20.1",
+  "build": 22,
+  "version": "0.21.0",
   "file": "Permafrost.zip",
-  "size": 578983807,
-  "sha256": "56385d36b57813d94d62f961935d0c390ad419f6049ebf65231f427cbdd23be1",
-  "notes": "Robot paint: OZYRN is black, every class has its own colour, markings are back, smooth edges",
+  "size": 552151673,
+  "sha256": "929406105d40525aeae6b8f5a2f411aae67709ff05b032b2cc40e1f07ae8f11c",
+  "notes": "Two new robots, all new sounds, truck and bicycle, safe bunkers with fast travel, armor plates, better water, no more flashes",
   "parts": [
     "Permafrost.zip.001",
     "Permafrost.zip.002",
@@ -17,7 +17,6 @@
     "Permafrost.zip.009",
     "Permafrost.zip.010",
     "Permafrost.zip.011",
-    "Permafrost.zip.012",
-    "Permafrost.zip.013"
+    "Permafrost.zip.012"
   ]
 }
