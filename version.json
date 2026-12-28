@@ -1,10 +1,10 @@
 {
-  "build": 22,
-  "version": "0.21.0",
+  "build": 23,
+  "version": "0.21.1",
   "file": "Permafrost.zip",
-  "size": 552151673,
-  "sha256": "929406105d40525aeae6b8f5a2f411aae67709ff05b032b2cc40e1f07ae8f11c",
-  "notes": "Two new robots, all new sounds, truck and bicycle, safe bunkers with fast travel, armor plates, better water, no more flashes",
+  "size": 552134494,
+  "sha256": "30e04da3009836f1e426a79fceb9049c7264a0a884d0f2c40dc9dc7cadc9cc9b",
+  "notes": "New glass sound, wolf howl fixed, inventory opens on All",
   "parts": [
     "Permafrost.zip.001",
     "Permafrost.zip.002",
